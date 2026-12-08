@@ -6,7 +6,7 @@ export const contact = {
   whatsappNumber: "919076004394",
   whatsappDisplay: "+91 90760 04394",
   email: "worldofwellness91@gmail.com",
-  instagramHandle: "worldofwellness_mumbai",
+  instagramHandle: "worldofwellness_global",
 };
 export const instagramUrl = contact.instagramHandle
   ? `https://instagram.com/${contact.instagramHandle}`
@@ -27,4 +27,11 @@ export function emailLink(topic) {
 export function gmailLink(topic) {
   const subject = topic ? `Enquiry: ${topic}` : "Enquiry";
   return `https://mail.google.com/mail/?view=cm&fs=1&to=${contact.email}&su=${encodeURIComponent(subject)}`;
+}
+export function whatsappCustom(message) {
+  return `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(message)}`;
+}
+
+export function gmailCustom(subject, body) {
+  return `https://mail.google.com/mail/?view=cm&fs=1&to=${contact.email}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
