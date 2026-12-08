@@ -4,15 +4,16 @@ export const about = {
     "We begin with paediatric therapy, supporting children and their families. We aim to support individuals with developmental, sensory, learning and functional difficulties, and we may extend our services to adults in the future.",
   ],
 
-    vision: {
+  vision: {
     text: "A world where every child and individual is supported to explore their potential, take part fully in everyday life and live a meaningful, fulfilling life.",
-    pending: true,
+    pending: false,
   },
 
   mission: {
     text: "To provide compassionate, family-centred therapy that builds independence, develops functional skills and supports the well-being of children and individuals as they grow.",
-    pending: true,
+    pending: false,
   },
+
   goals: [
     "Develop independence",
     "Improve participation in everyday activities",

@@ -6,7 +6,7 @@ export const services = [
   {
     title: "Occupational Therapy",
     confirmed: true,
-    pending: true,
+    pending: false,
     summary:
       "Supporting children to build independence, develop functional skills and take part in everyday activities at home, at school and in the community.",
     description: [
