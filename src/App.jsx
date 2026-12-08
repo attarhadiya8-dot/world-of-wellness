@@ -8,6 +8,7 @@ import WhoWeSupportPage from "./pages/WhoWeSupportPage";
 import Team from "./pages/Team";
 import TeamMember from "./pages/TeamMember";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
+import Services from "./pages/Services";
 
 const Placeholder = ({ title }) => (
   <main className="section">
@@ -25,7 +26,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
-        <Route path="/services" element={<Placeholder title="Services" />} />
+        <Route path="/services" element={<Services />} />
         <Route path="/who-we-support" element={<WhoWeSupportPage />} />
         <Route path="/team" element={<Team />} />
         <Route path="/team/:slug" element={<TeamMember />} />

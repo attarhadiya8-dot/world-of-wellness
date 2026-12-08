@@ -17,9 +17,7 @@ function PrivacyPolicy() {
 
       <section className="policy">
         <div className="container policy__inner">
-          <span className="policy__draft">
-            Draft, pending review by the founders and a legal professional
-          </span>
+          
           <p className="policy__date">Last updated: November 2026</p>
 
           <h2>About this website</h2>
