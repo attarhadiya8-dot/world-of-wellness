@@ -1,13 +1,15 @@
 // Each team member's information is kept separate and exactly as supplied.
 // photo: null shows a placeholder. Add an image only after the person
 // has approved their photograph.
+import sayali from "../assets/sayali.jpg";
+import siddiqua from "../assets/siddiqua.jpg";
 
 export const team = [
   {
     slug: "sayali-parab",
     name: "Dr. Sayali Parab",
     designation: "Occupational Therapy Consultant",
-    photo: null,
+    photo: sayali,
     shortDescription:
       "10+ years supporting individuals with autism, ADHD, learning disabilities and developmental disabilities.",
     keyPoint: "Narrative Therapy (Diploma)",
@@ -23,7 +25,7 @@ export const team = [
     slug: "siddiqua-shaikh",
     name: "Dr. Siddiqua Shaikh",
     designation: "Paediatric Occupational Therapist",
-    photo: null,
+    photo: siddiqua,
     shortDescription:
       "Supporting children with autism, Down syndrome, learning disabilities, developmental delay, sensory and attention difficulties, and handwriting challenges.",
     keyPoint: "Child-centred, play-based approach",
