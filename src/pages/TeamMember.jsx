@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { team } from "../data/team";
 import Button from "../components/Button";
+import PageMeta from "../components/PageMeta";
 import "./TeamMember.css";
 
 function TeamMember() {
@@ -23,6 +24,11 @@ function TeamMember() {
 
   return (
     <main className="section">
+      <PageMeta
+        title={member.name}
+        description={`${member.name}, ${member.designation} at World of Wellness.`}
+      />
+
       <div className="container">
         <Link to="/team" className="profile__back">
           ← Our Team
