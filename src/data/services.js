@@ -42,6 +42,5 @@ export const services = [
       },
     ],
   },
-  { title: "Speech Therapy", confirmed: false, summary: "" },
-  { title: "Physiotherapy", confirmed: false, summary: "" },
+  
 ];
