@@ -1,6 +1,7 @@
 import PageHeader from "../components/PageHeader";
 import Button from "../components/Button";
 import { about } from "../data/about";
+import PageMeta from "../components/PageMeta";
 import "./About.css";
 
 function Pending({ show }) {
@@ -10,6 +11,10 @@ function Pending({ show }) {
 function About() {
   return (
     <main>
+      <PageMeta
+        title="About Us"
+        description="Learn about World of Wellness, our vision, mission, approach and values."
+      />
       <PageHeader
         label="About us"
         title={

@@ -3,6 +3,7 @@ import PageHeader from "../components/PageHeader";
 import Button from "../components/Button";
 import { services } from "../data/services";
 import { whatsappLink, gmailLink } from "../data/contact";
+import PageMeta from "../components/PageMeta";
 import "./Services.css";
 
 function Services() {
@@ -11,6 +12,10 @@ function Services() {
 
   return (
     <main>
+        <PageMeta
+        title="Services"
+        description="Occupational therapy services for children and families at World of Wellness."
+      />
       <PageHeader
         label="Services"
         title={

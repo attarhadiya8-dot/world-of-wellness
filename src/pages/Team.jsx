@@ -1,11 +1,16 @@
 import { team } from "../data/team";
 import PageHeader from "../components/PageHeader";
 import TeamCard from "../components/TeamCard";
+import PageMeta from "../components/PageMeta";
 import "../components/TeamPreview.css";
 
 function Team() {
   return (
     <main>
+      <PageMeta
+        title="Our Team"
+        description="Meet the occupational therapists at World of Wellness"
+      />
       <PageHeader
         label="Our team"
         title={

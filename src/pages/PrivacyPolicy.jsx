@@ -1,10 +1,15 @@
 import PageHeader from "../components/PageHeader";
 import { contact, gmailLink } from "../data/contact";
+import PageMeta from "../components/PageMeta";
 import "./PrivacyPolicy.css";
 
 function PrivacyPolicy() {
   return (
     <main>
+      <PageMeta
+        title="Privacy Policy"
+        description="How the World of Wellness website handles your information."
+      />
       <PageHeader
         label="Privacy"
         title={

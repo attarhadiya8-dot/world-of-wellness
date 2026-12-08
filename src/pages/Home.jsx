@@ -4,10 +4,12 @@ import ServicesOverview from "../components/ServicesOverview";
 import WhoWeSupport from "../components/WhoWeSupport";
 import TeamPreview from "../components/TeamPreview";
 import ContactCTA from "../components/ContactCTA";
-
+import PageMeta from "../components/PageMeta";
 function Home() {
   return (
     <main>
+      <PageMeta description="World of Wellness: paediatric therapy supporting children and families with care, connection and growth." />
+      
       <Hero />
       <Introduction />
       <ServicesOverview />

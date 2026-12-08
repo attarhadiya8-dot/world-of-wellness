@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import PageMeta from "../components/PageMeta";
 import PageHeader from "../components/PageHeader";
 import {
   contact,
@@ -45,6 +46,10 @@ function Contact() {
 
   return (
     <main>
+        <PageMeta
+        title="Contact Us"
+        description="Contact World of Wellness by WhatsApp, email or Instagram."
+      />
       <PageHeader
         label="Contact us"
         title={
